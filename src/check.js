@@ -32,7 +32,13 @@ const look = () => {
     if (e.scrollWidth > e.clientWidth + 2 && s.overflowX === 'hidden' && s.textOverflow !== 'ellipsis' && s.display !== 'inline') cut.push(`${name(e)} "${words}"`)
     const b = behind(e), c = rgba(s.color); if (b && c[3] > 250 && !e.disabled) { const [x, y] = [lum(c), lum(b)].sort((p, q) => q - p), r = (x + .05) / (y + .05); if (r < (size >= 24 || (size >= 18.6 && +s.fontWeight >= 700) ? 3 : 4.5)) weak.push(`${name(e)} "${words}" ${r.toFixed(1)}`) }
   }
-  return { height: document.documentElement.scrollHeight, sidewaysScroll: wide, tooWide: wide ? [...document.querySelectorAll('body *')].filter(e => seen(e) && e.getBoundingClientRect().right > w + 1).slice(0, 5).map(name) : [],
+  // One button size and one section spacing across the page.
+  const painted = e => { const s = getComputedStyle(e); return rgba(s.backgroundColor)[3] > 0 || parseFloat(s.borderTopWidth) > 0 }
+  const distinct = list => [...new Set(list)].sort((a, b) => a - b)
+  const buttonHeights = distinct([...document.querySelectorAll('button, a, input[type=submit]')].filter(e => seen(e) && getComputedStyle(e).display !== 'inline' && painted(e) && e.textContent.trim().length > 1).map(e => Math.round(e.getBoundingClientRect().height / 2) * 2))
+  const sectionSpacing = distinct([...document.querySelectorAll('main > section')].filter(seen).map(e => Math.round(parseFloat(getComputedStyle(e).paddingTop))))
+  return { height: document.documentElement.scrollHeight,
+    unevenButtons: buttonHeights.length > 1 ? buttonHeights.map(h => `${h}px`) : [], unevenSections: sectionSpacing.length > 1 ? sectionSpacing.map(h => `${h}px`) : [], sidewaysScroll: wide, tooWide: wide ? [...document.querySelectorAll('body *')].filter(e => seen(e) && e.getBoundingClientRect().right > w + 1).slice(0, 5).map(name) : [],
     brokenPictures: [...document.images].filter(i => i.complete && !i.naturalWidth && i.getAttribute('src')).map(i => i.getAttribute('src')).slice(0, 8),
     smallTapTargets: [...document.querySelectorAll('button, a, input, select')].filter(e => { const r = e.getBoundingClientRect(); return seen(e) && getComputedStyle(e).display !== 'inline' && (r.height < 24 || r.width < 24) }).slice(0, 5).map(name),
     tinyText: tiny.slice(0, 5), weakContrast: weak.slice(0, 6), cutOffText: cut.slice(0, 5) }

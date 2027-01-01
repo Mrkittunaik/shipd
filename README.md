@@ -67,7 +67,7 @@ The backend is one Node.js file with SQLite and no packages to install. It needs
 | `find_components` | Lists components, or returns the code of several at once |
 | `find_skills`, `search_design` | Open a design skill, or search UX rules, page patterns, charts, font pairs and palettes |
 | `find_fonts`, `find_libraries`, `find_sources` | Search the lists above |
-| `find_images`, `save_image` | Search photos that allow commercial use, and save one with its credit |
+| `find_images`, `save_image` | Search photos that allow commercial use (Wikimedia Commons and Openverse need no key), and save one with its credit |
 | `find_icons`, `find_3d` | Search open icon sets, and CC0 models, textures and light maps |
 | `check_page` | The whole page in one picture per screen size, with weak contrast, cut-off text, sideways scroll, small buttons and errors listed |
 | `audit_design` | Finds signs of generated design, accessibility gaps and missing search tags |
