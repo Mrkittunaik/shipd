@@ -23,6 +23,16 @@ Do not show each section for approval unless the person asks. Do not rewrite a w
 
 **Another code language.** Call `start_project` with `parts: ["site", "admin"]`, then build the backend in that language from `API.md`. The admin panel works with any backend that keeps those addresses.
 
+## One pass, few tokens
+
+Decide these before writing, so no second round is spent on them:
+
+- **One button size.** One class sets height, padding and corner for every button and chip. Variants change only colour.
+- **One section spacing.** One variable, such as `--space-section`, is the top and bottom padding of every section.
+- **Real photos first.** Call `find_images` once for each dish, product or place and `save_image` the one that fits. Look at every saved photo before using it: search titles are often wrong. Draw or render something only when no photo fits.
+- **Shops and restaurants.** After the first screen come three or four best sellers, then category tiles of equal size, then the full list.
+- **Credit.** Photos from `credits.json` are credited on the page.
+
 ## What makes a page look generated
 
 - The same order every time: centred headline, two buttons, three equal cards, quotes, pricing, big call to action.

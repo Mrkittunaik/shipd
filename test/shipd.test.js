@@ -95,3 +95,10 @@ test('every outside skill opens, names its author and ships its licence', async 
   assert.match(readSkill('emil-design-eng', 'recipes.md'), /button/i); assert.throws(() => readSkill('../../etc')); assert.throws(() => readSkill('layout', '../LICENSE'))
   for (const k of designData) assert.ok(searchDesign(k, 'modern dashboard form button premium color chart animation').length, k)
 })
+
+test('find_images reads Wikimedia Commons and keeps only reusable licences', async t => {
+  const page = (index, licence) => ({ index, title: `File:Dish ${index}.jpg`, imageinfo: [{ thumburl: `https://thumb.wikimedia.org/${index}.jpg?utm=1`, descriptionurl: 'https://commons.wikimedia.org/x', width: 1600, height: 1200, extmetadata: { LicenseShortName: { value: licence }, Artist: { value: '<a>Asha</a>' } } }] })
+  t.mock.method(globalThis, 'fetch', async () => new Response(JSON.stringify({ query: { pages: { 1: page(2, 'CC BY-SA 4.0'), 2: page(1, 'CC BY-NC 2.0') } } }), { headers: { 'content-type': 'application/json' } }))
+  const r = await findImages({ query: 'biryani', provider: 'commons' }, {})
+  assert.equal(r.images.length, 1); assert.equal(r.images[0].credit, 'Asha, CC BY-SA 4.0, Wikimedia Commons')
+})

@@ -24,6 +24,18 @@ const photo = {
     const d = await getJson('https://pixabay.com/api/?' + q({ key, q: query, image_type: 'photo', safesearch: 'true', per_page: Math.max(3, count), orientation: { landscape: 'horizontal', portrait: 'vertical' }[orientation] }))
     return d.hits.slice(0, count).map(p => ({ source: 'Pixabay', url: p.largeImageURL, page: p.pageURL, alt: p.tags, width: p.imageWidth, height: p.imageHeight, licence: 'Pixabay Content License', credit: `Image by ${p.user} on Pixabay`, use: 'download' }))
   },
+  async commons({ query, count, orientation }) {
+    // Wikimedia Commons: no key. Ask for a standard thumbnail width, as its rules want.
+    const d = await getJson('https://commons.wikimedia.org/w/api.php?' + q({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: 6, gsrlimit: 40, prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: 960 }))
+    if (d.error) throw new Error(`commons.wikimedia.org: ${d.error.code}`)
+    const plain = v => String(v?.value || '').replace(/<[^>]*>/g, '').trim()
+    const shape = (w, h) => !orientation || (orientation === 'landscape' ? w > h : orientation === 'portrait' ? h > w : Math.abs(w - h) < w * .1)
+    return Object.values(d.query?.pages || {}).sort((a, b) => a.index - b.index).flatMap(p => {
+      const i = p.imageinfo?.[0], m = i?.extmetadata || {}, licence = plain(m.LicenseShortName)
+      if (!i || !/^(CC0|CC BY(-SA)? [\d.]+|Public domain)/i.test(licence) || !/\.(jpe?g|png|webp)(\?|$)/i.test(i.thumburl) || !shape(i.width, i.height)) return []
+      return [{ source: 'Wikimedia Commons', url: i.thumburl, page: i.descriptionurl, alt: p.title.replace(/^File:|\.\w+$/g, ''), width: i.width, height: i.height, licence, licenceUrl: m.LicenseUrl?.value, credit: `${plain(m.Artist) || 'Unknown author'}, ${licence}, Wikimedia Commons`, use: 'download' }]
+    }).slice(0, count)
+  },
   async openverse({ query, count, orientation }) {
     const d = await getJson('https://api.openverse.org/v1/images/?' + q({ q: query, page_size: count, license_type: 'commercial,modification', aspect_ratio: { landscape: 'wide', portrait: 'tall', square: 'square' }[orientation] }))
     return d.results.map(p => ({ source: 'Openverse', url: p.url, page: p.foreign_landing_url, alt: p.title || '', width: p.width, height: p.height, licence: `${String(p.license).toUpperCase()} ${p.license_version || ''}`.trim(), licenceUrl: p.license_url, credit: p.attribution || `${p.title} by ${p.creator}`, use: 'download' }))
@@ -32,7 +44,7 @@ const photo = {
 const KEYS = { pexels: 'PEXELS_API_KEY', unsplash: 'UNSPLASH_ACCESS_KEY', pixabay: 'PIXABAY_API_KEY' }
 
 export async function findImages({ query, count = 6, orientation, provider }, env = process.env) {
-  const order = provider ? [provider] : [...Object.keys(KEYS).filter(p => env[KEYS[p]]), 'openverse']
+  const order = provider ? [provider] : [...Object.keys(KEYS).filter(p => env[KEYS[p]]), 'openverse', 'commons']
   const problems = []
   for (const p of order) {
     if (!photo[p]) throw new Error(`Unknown provider ${p}`)
