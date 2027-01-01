@@ -1,0 +1,1005 @@
+{
+ "checked": "2027-01-01",
+ "note": "Licence and version as published on npm on that date. Prefer native CSS first, then one library per job.",
+ "libraries": [
+  {
+   "name": "motion",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/motion",
+   "version": "15.1.0",
+   "about": "An animation library for JavaScript and React."
+  },
+  {
+   "name": "gsap",
+   "kind": "animation",
+   "licence": "Standard 'no charge' license: https://gsap.com/standard-license.",
+   "use": "read the licence first",
+   "url": "https://www.npmjs.com/package/gsap",
+   "version": "3.15.1",
+   "about": "GSAP is a framework-agnostic JavaScript animation library that turns developers into animation superheroes. Bu"
+  },
+  {
+   "name": "lenis",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/lenis",
+   "version": "1.3.32",
+   "about": "How smooth scroll should be"
+  },
+  {
+   "name": "animejs",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/animejs",
+   "version": "5.1.0",
+   "about": "Fast, versatile and lightweight animation engine for the web"
+  },
+  {
+   "name": "@formkit/auto-animate",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@formkit/auto-animate",
+   "version": "0.11.0",
+   "about": "Add motion to your apps with a single line of code."
+  },
+  {
+   "name": "splitting",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/splitting",
+   "version": "1.1.0",
+   "about": "Micro-library to split a DOM element's words & chars into elements populated with CSS vars."
+  },
+  {
+   "name": "split-type",
+   "kind": "animation",
+   "licence": "ISC",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/split-type",
+   "version": "0.3.4",
+   "about": "A javascript library that splits plain text into individual lines, words, and characters."
+  },
+  {
+   "name": "@react-spring/web",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@react-spring/web",
+   "version": "10.1.2",
+   "about": "`react-dom` support"
+  },
+  {
+   "name": "vanilla-tilt",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/vanilla-tilt",
+   "version": "1.8.1",
+   "about": "A smooth 3D tilt javascript library forked from Tilt.js"
+  },
+  {
+   "name": "tw-animate-css",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/tw-animate-css",
+   "version": "1.5.0",
+   "about": "TailwindCSS v4.0 compatible replacement for `tailwindcss-animate`."
+  },
+  {
+   "name": "@theatre/core",
+   "kind": "animation",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@theatre/core",
+   "version": "0.7.2",
+   "about": "Motion design editor for the web"
+  },
+  {
+   "name": "lottie-web",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/lottie-web",
+   "version": "5.13.0",
+   "about": "After Effects plugin for exporting animations to SVG + JavaScript or canvas + JavaScript"
+  },
+  {
+   "name": "@lottiefiles/dotlottie-web",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@lottiefiles/dotlottie-web",
+   "version": "0.86.0",
+   "about": "Lottie and DotLottie player for the web"
+  },
+  {
+   "name": "@rive-app/canvas",
+   "kind": "animation",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@rive-app/canvas",
+   "version": "2.61.0",
+   "about": "Rive web runtime with the canvas renderer. Rive is an agent-native 2D and 3D engine for games, apps, and inter"
+  },
+  {
+   "name": "three",
+   "kind": "3d",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/three",
+   "version": "0.188.0",
+   "about": "JavaScript 3D library"
+  },
+  {
+   "name": "@react-three/fiber",
+   "kind": "3d",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@react-three/fiber",
+   "version": "9.8.2",
+   "about": "A React renderer for Threejs"
+  },
+  {
+   "name": "@react-three/drei",
+   "kind": "3d",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@react-three/drei",
+   "version": "10.7.9",
+   "about": "useful add-ons for react-three-fiber"
+  },
+  {
+   "name": "postprocessing",
+   "kind": "3d",
+   "licence": "Zlib",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/postprocessing",
+   "version": "6.39.7",
+   "about": "A post processing library for three.js."
+  },
+  {
+   "name": "ogl",
+   "kind": "3d",
+   "licence": "Unlicense",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/ogl",
+   "version": "1.0.11",
+   "about": "WebGL Library"
+  },
+  {
+   "name": "curtainsjs",
+   "kind": "3d",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/curtainsjs",
+   "version": "8.1.6",
+   "about": "<h2>What is it ?</h2> <p> Shaders are the next front-end web developpment big thing, with the ability to creat"
+  },
+  {
+   "name": "@google/model-viewer",
+   "kind": "3d",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@google/model-viewer",
+   "version": "4.4.0",
+   "about": "Easily display interactive 3D models on the web and in AR!"
+  },
+  {
+   "name": "camera-controls",
+   "kind": "3d",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/camera-controls",
+   "version": "3.1.2",
+   "about": "A camera control for three.js, similar to THREE.OrbitControls yet supports smooth transitions and more feature"
+  },
+  {
+   "name": "swiper",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/swiper",
+   "version": "14.6.0",
+   "about": "Most modern mobile touch slider and framework with hardware accelerated transitions"
+  },
+  {
+   "name": "embla-carousel",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/embla-carousel",
+   "version": "8.6.0",
+   "about": "A lightweight carousel library with fluid motion and great swipe precision"
+  },
+  {
+   "name": "keen-slider",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/keen-slider",
+   "version": "6.8.6",
+   "about": "The HTML touch slider carousel with the most native feeling you will get."
+  },
+  {
+   "name": "photoswipe",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/photoswipe",
+   "version": "5.4.4",
+   "about": "JavaScript gallery"
+  },
+  {
+   "name": "glightbox",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/glightbox",
+   "version": "3.3.1",
+   "about": "Pure Javascript lightbox"
+  },
+  {
+   "name": "plyr",
+   "kind": "carousel and media",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/plyr",
+   "version": "3.8.5",
+   "about": "Deprecated; security updates only. Use Video.js 10 for new projects (https://videojs.org). A simple, accessibl"
+  },
+  {
+   "name": "wavesurfer.js",
+   "kind": "carousel and media",
+   "licence": "BSD-3-Clause",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/wavesurfer.js",
+   "version": "8.1.7",
+   "about": "Audio waveform player"
+  },
+  {
+   "name": "radix-ui",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/radix-ui",
+   "version": "1.10.1",
+   "about": ""
+  },
+  {
+   "name": "@base-ui-components/react",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@base-ui-components/react",
+   "version": "1.0.0-rc.0",
+   "about": "Base UI is a library of headless ('unstyled') React components and low-level hooks. You gain complete control "
+  },
+  {
+   "name": "@ark-ui/react",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@ark-ui/react",
+   "version": "5.40.3",
+   "about": "A collection of unstyled, accessible UI components for React, utilizing state machines for seamless interactio"
+  },
+  {
+   "name": "@headlessui/react",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@headlessui/react",
+   "version": "2.2.10",
+   "about": "A set of completely unstyled, fully accessible UI components for React, designed to integrate beautifully with"
+  },
+  {
+   "name": "react-aria-components",
+   "kind": "interface kit",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/react-aria-components",
+   "version": "1.23.0",
+   "about": "A library of styleable components built using React Aria"
+  },
+  {
+   "name": "vaul",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/vaul",
+   "version": "1.1.2",
+   "about": "Drawer component for React."
+  },
+  {
+   "name": "sonner",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/sonner",
+   "version": "2.0.8",
+   "about": "An opinionated toast component for React."
+  },
+  {
+   "name": "cmdk",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/cmdk",
+   "version": "1.1.1",
+   "about": "<p align=\"center\"> <img src=\"./website/public/og.png\" /> </p>"
+  },
+  {
+   "name": "daisyui",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/daisyui",
+   "version": "5.8.3",
+   "about": "daisyUI 5 - The Tailwind CSS Component Library"
+  },
+  {
+   "name": "flowbite",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/flowbite",
+   "version": "5.0.0",
+   "about": "The most popular library of interactive components built with Tailwind CSS"
+  },
+  {
+   "name": "preline",
+   "kind": "interface kit",
+   "licence": "Licensed under MIT and Preline UI Fair Use License",
+   "use": "read the licence first",
+   "url": "https://www.npmjs.com/package/preline",
+   "version": "5.1.0",
+   "about": "Preline UI is an open-source set of prebuilt UI components based on the utility-first Tailwind CSS framework."
+  },
+  {
+   "name": "@mantine/core",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@mantine/core",
+   "version": "9.9.3",
+   "about": "React components library focused on usability, accessibility and developer experience"
+  },
+  {
+   "name": "@chakra-ui/react",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@chakra-ui/react",
+   "version": "3.38.0",
+   "about": "Responsive and accessible React UI components built with React and Emotion"
+  },
+  {
+   "name": "@heroui/react",
+   "kind": "interface kit",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@heroui/react",
+   "version": "3.2.9",
+   "about": "🚀 Beautiful and modern React UI library built with Tailwind CSS 4.0."
+  },
+  {
+   "name": "@shoelace-style/shoelace",
+   "kind": "interface kit",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@shoelace-style/shoelace",
+   "version": "2.20.1",
+   "about": "A forward-thinking library of web components."
+  },
+  {
+   "name": "tailwindcss",
+   "kind": "css",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/tailwindcss",
+   "version": "4.3.5",
+   "about": "A utility-first CSS framework for rapidly building custom user interfaces."
+  },
+  {
+   "name": "unocss",
+   "kind": "css",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/unocss",
+   "version": "66.15.0",
+   "about": "The instant on-demand Atomic CSS engine."
+  },
+  {
+   "name": "open-props",
+   "kind": "css",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/open-props",
+   "version": "1.7.23",
+   "about": "<div align=\"center\">"
+  },
+  {
+   "name": "@picocss/pico",
+   "kind": "css",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@picocss/pico",
+   "version": "2.1.1",
+   "about": "Minimal CSS Framework for semantic HTML"
+  },
+  {
+   "name": "lucide",
+   "kind": "icons",
+   "licence": "ISC",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/lucide",
+   "version": "1.98.0",
+   "about": "A Lucide icon library package for web and javascript applications."
+  },
+  {
+   "name": "@phosphor-icons/core",
+   "kind": "icons",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@phosphor-icons/core",
+   "version": "2.1.1",
+   "about": "Icon catalog and assets for Phosphor"
+  },
+  {
+   "name": "@tabler/icons",
+   "kind": "icons",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@tabler/icons",
+   "version": "3.65.0",
+   "about": "Free, MIT-licensed Tabler Icons as SVG files, with icon metadata."
+  },
+  {
+   "name": "heroicons",
+   "kind": "icons",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/heroicons",
+   "version": "2.2.0",
+   "about": "<p align=\"center\"> <a href=\"https://heroicons.com\" target=\"_blank\"> <picture> <source media=\"(prefers-color-sc"
+  },
+  {
+   "name": "iconoir",
+   "kind": "icons",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/iconoir",
+   "version": "7.12.2",
+   "about": "Iconoir: 1,300+ free, open source (MIT) SVG icons with solid variants, as SVG files and a CSS stylesheet. 24x2"
+  },
+  {
+   "name": "remixicon",
+   "kind": "icons",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/remixicon",
+   "version": "4.9.1",
+   "about": "Remix Icon is a set of open source neutral style system symbols elaborately crafted for designers and develope"
+  },
+  {
+   "name": "simple-icons",
+   "kind": "icons",
+   "licence": "CC0-1.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/simple-icons",
+   "version": "16.42.0",
+   "about": "SVG icons for popular brands https://simpleicons.org"
+  },
+  {
+   "name": "recharts",
+   "kind": "charts",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/recharts",
+   "version": "3.11.3",
+   "about": "React charts"
+  },
+  {
+   "name": "chart.js",
+   "kind": "charts",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/chart.js",
+   "version": "4.6.4",
+   "about": "Simple HTML5 charts using the canvas element."
+  },
+  {
+   "name": "echarts",
+   "kind": "charts",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/echarts",
+   "version": "6.1.0",
+   "about": "Apache ECharts is a powerful, interactive charting and data visualization library for browser"
+  },
+  {
+   "name": "uplot",
+   "kind": "charts",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/uplot",
+   "version": "1.6.32",
+   "about": "A small, fast chart for time series, lines, areas, ohlc & bars"
+  },
+  {
+   "name": "d3",
+   "kind": "charts",
+   "licence": "ISC",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/d3",
+   "version": "7.9.2",
+   "about": "Data-Driven Documents"
+  },
+  {
+   "name": "@visx/visx",
+   "kind": "charts",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@visx/visx",
+   "version": "4.0.0",
+   "about": "One stop install for all visx packages"
+  },
+  {
+   "name": "@nivo/core",
+   "kind": "charts",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@nivo/core",
+   "version": "0.99.0",
+   "about": ""
+  },
+  {
+   "name": "leaflet",
+   "kind": "maps and calendar",
+   "licence": "BSD-2-Clause",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/leaflet",
+   "version": "1.9.4",
+   "about": "JavaScript library for mobile-friendly interactive maps"
+  },
+  {
+   "name": "maplibre-gl",
+   "kind": "maps and calendar",
+   "licence": "BSD-3-Clause",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/maplibre-gl",
+   "version": "6.23.1",
+   "about": "BSD licensed community fork of mapbox-gl, a WebGL interactive maps library"
+  },
+  {
+   "name": "@fullcalendar/core",
+   "kind": "maps and calendar",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@fullcalendar/core",
+   "version": "7.2.0",
+   "about": "FullCalendar core types package"
+  },
+  {
+   "name": "@tanstack/table-core",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@tanstack/table-core",
+   "version": "9.3.8",
+   "about": "Headless UI for building powerful tables & datagrids for TS/JS."
+  },
+  {
+   "name": "react-hook-form",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/react-hook-form",
+   "version": "7.95.0",
+   "about": "Performant, flexible and extensible forms library for React Hooks"
+  },
+  {
+   "name": "zod",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/zod",
+   "version": "4.6.7",
+   "about": "TypeScript-first schema declaration and validation library with static type inference"
+  },
+  {
+   "name": "valibot",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/valibot",
+   "version": "1.6.0",
+   "about": "The modular and type safe schema library for validating structural data"
+  },
+  {
+   "name": "@tiptap/core",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@tiptap/core",
+   "version": "3.35.4",
+   "about": "headless rich text editor"
+  },
+  {
+   "name": "sortablejs",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/sortablejs",
+   "version": "1.15.7",
+   "about": "JavaScript library for reorderable drag-and-drop lists on modern browsers and touch devices. No jQuery require"
+  },
+  {
+   "name": "@dnd-kit/core",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@dnd-kit/core",
+   "version": "6.3.1",
+   "about": "dnd kit – a lightweight React library for building performant and accessible drag and drop experiences"
+  },
+  {
+   "name": "@floating-ui/dom",
+   "kind": "forms and tables",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@floating-ui/dom",
+   "version": "1.8.1",
+   "about": "Floating UI for the web"
+  },
+  {
+   "name": "@refinedev/core",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@refinedev/core",
+   "version": "5.0.12",
+   "about": "Refine is a React meta-framework for building enterprise-level, data-intensive applications rapidly with suppo"
+  },
+  {
+   "name": "ra-core",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/ra-core",
+   "version": "5.15.9",
+   "about": "Core components of react-admin, a frontend Framework for building admin applications on top of REST services, "
+  },
+  {
+   "name": "adminjs",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/adminjs",
+   "version": "7.8.17",
+   "about": "Admin panel for apps written in node.js"
+  },
+  {
+   "name": "payload",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/payload",
+   "version": "3.97.0",
+   "about": "Node, React, Headless CMS and Application Framework built on Next.js"
+  },
+  {
+   "name": "@strapi/strapi",
+   "kind": "admin and cms",
+   "licence": "SEE LICENSE IN LICENSE",
+   "use": "read the licence first",
+   "url": "https://www.npmjs.com/package/@strapi/strapi",
+   "version": "5.68.0",
+   "about": "An open source headless CMS solution to create and manage your own API. It provides a powerful dashboard and f"
+  },
+  {
+   "name": "directus",
+   "kind": "admin and cms",
+   "licence": "SEE LICENSE IN license",
+   "use": "read the licence first",
+   "url": "https://www.npmjs.com/package/directus",
+   "version": "12.8.0",
+   "about": "Directus is a real-time API and App dashboard for managing SQL database content"
+  },
+  {
+   "name": "@medusajs/medusa",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@medusajs/medusa",
+   "version": "2.25.9",
+   "about": "Building blocks for digital commerce"
+  },
+  {
+   "name": "@keystone-6/core",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@keystone-6/core",
+   "version": "9.0.0",
+   "about": ""
+  },
+  {
+   "name": "tinacms",
+   "kind": "admin and cms",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/tinacms",
+   "version": "3.15.4",
+   "about": ""
+  },
+  {
+   "name": "decap-cms",
+   "kind": "admin and cms",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/decap-cms",
+   "version": "3.20.0",
+   "about": "An extensible, open source, Git-based, React CMS for static sites."
+  },
+  {
+   "name": "express",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/express",
+   "version": "5.3.0",
+   "about": "Fast, unopinionated, minimalist web framework"
+  },
+  {
+   "name": "fastify",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/fastify",
+   "version": "5.12.10",
+   "about": "Fast and low overhead web framework, for Node.js"
+  },
+  {
+   "name": "hono",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/hono",
+   "version": "5.0.8",
+   "about": "Web framework built on Web Standards"
+  },
+  {
+   "name": "@nestjs/core",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@nestjs/core",
+   "version": "12.8.0",
+   "about": "The core of NestJS, a TypeScript framework for Node.js backends: modules, dependency injection and the request"
+  },
+  {
+   "name": "@adonisjs/core",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@adonisjs/core",
+   "version": "7.7.3",
+   "about": "Core of AdonisJS"
+  },
+  {
+   "name": "drizzle-orm",
+   "kind": "backend",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/drizzle-orm",
+   "version": "0.45.4",
+   "about": "Drizzle ORM package for SQL databases"
+  },
+  {
+   "name": "@prisma/client",
+   "kind": "backend",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@prisma/client",
+   "version": "7.10.1",
+   "about": "Prisma Client is an auto-generated, type-safe and modern JavaScript/TypeScript ORM for Node.js that's tailored"
+  },
+  {
+   "name": "kysely",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/kysely",
+   "version": "0.29.10",
+   "about": "Type safe SQL query builder"
+  },
+  {
+   "name": "better-auth",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/better-auth",
+   "version": "1.7.32",
+   "about": "The most comprehensive authentication framework for TypeScript."
+  },
+  {
+   "name": "next-auth",
+   "kind": "backend",
+   "licence": "ISC",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/next-auth",
+   "version": "4.24.15",
+   "about": "Authentication for Next.js"
+  },
+  {
+   "name": "passport",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/passport",
+   "version": "0.7.0",
+   "about": "Simple, unobtrusive authentication for Node.js."
+  },
+  {
+   "name": "argon2",
+   "kind": "backend",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/argon2",
+   "version": "0.45.3",
+   "about": "An Argon2 library for Node"
+  },
+  {
+   "name": "astro",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/astro",
+   "version": "7.5.8",
+   "about": "Astro is a modern site builder with web best practices, performance, and DX front-of-mind."
+  },
+  {
+   "name": "next",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/next",
+   "version": "16.5.3",
+   "about": "The React Framework"
+  },
+  {
+   "name": "nuxt",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/nuxt",
+   "version": "4.7.1",
+   "about": "Nuxt is a free and open-source framework with an intuitive and extendable way to create type-safe, performant "
+  },
+  {
+   "name": "svelte",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/svelte",
+   "version": "5.64.0",
+   "about": "Cybernetically enhanced web apps"
+  },
+  {
+   "name": "vue",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/vue",
+   "version": "3.5.49",
+   "about": "The progressive JavaScript framework for building modern web UI."
+  },
+  {
+   "name": "react",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/react",
+   "version": "19.3.1",
+   "about": "React is a JavaScript library for building user interfaces."
+  },
+  {
+   "name": "@11ty/eleventy",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/@11ty/eleventy",
+   "version": "3.2.0",
+   "about": "A simpler static site generator."
+  },
+  {
+   "name": "vite",
+   "kind": "site framework",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/vite",
+   "version": "8.4.6",
+   "about": "Native-ESM powered web dev build tool"
+  },
+  {
+   "name": "sharp",
+   "kind": "tools",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/sharp",
+   "version": "0.35.6",
+   "about": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF im"
+  },
+  {
+   "name": "pagefind",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/pagefind",
+   "version": "1.6.0",
+   "about": "Implement search on any static website."
+  },
+  {
+   "name": "fuse.js",
+   "kind": "tools",
+   "licence": "Apache-2.0",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/fuse.js",
+   "version": "7.5.0",
+   "about": "Lightweight fuzzy-search"
+  },
+  {
+   "name": "dayjs",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/dayjs",
+   "version": "1.11.23",
+   "about": "2KB immutable date time library alternative to Moment.js with the same modern API "
+  },
+  {
+   "name": "i18next",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/i18next",
+   "version": "27.2.17",
+   "about": "Your site or app in more languages. Every text in a plain file in your repo."
+  },
+  {
+   "name": "qrcode",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/qrcode",
+   "version": "1.5.4",
+   "about": "QRCode / 2d Barcode api with both server side and client side support using canvas"
+  },
+  {
+   "name": "jspdf",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/jspdf",
+   "version": "4.2.1",
+   "about": "PDF Document creation from JavaScript"
+  },
+  {
+   "name": "driver.js",
+   "kind": "tools",
+   "licence": "MIT",
+   "use": "free",
+   "url": "https://www.npmjs.com/package/driver.js",
+   "version": "1.14.0",
+   "about": "<br /><br />"
+  }
+ ]
+}

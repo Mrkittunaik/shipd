@@ -1,0 +1,58 @@
+{
+  "name": "shipd",
+  "version": "0.3.0",
+  "description": "An open-source website builder agent for Claude, Cursor and VS Code. Plans, designs, builds and checks a site, its admin panel and its backend, using only free assets with known licences.",
+  "type": "module",
+  "bin": {
+    "shipd": "bin/shipd.js"
+  },
+  "main": "src/server.js",
+  "files": [
+    "LICENSE",
+    "README.md",
+    "bin",
+    "components",
+    "data",
+    "library",
+    "skills",
+    "src",
+    "starter"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "gallery": "node scripts/gallery.js",
+    "start": "node bin/shipd.js mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "cursor",
+    "ai-agent",
+    "website-builder",
+    "web-design",
+    "ui-components",
+    "design-system",
+    "admin-panel",
+    "landing-page",
+    "threejs",
+    "open-source"
+  ],
+  "author": "Kittu (https://github.com/Mrkittunaik)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mrkittunaik/shipd.git"
+  },
+  "homepage": "https://github.com/Mrkittunaik/shipd#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "playwright-core": "^1.50.0",
+    "zod": "^4.6.7"
+  }
+}

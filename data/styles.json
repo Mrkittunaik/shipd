@@ -1,0 +1,778 @@
+[
+ {
+  "id": "aurora",
+  "name": "Aurora",
+  "fits": [
+   "premium",
+   "luxury",
+   "modern",
+   "elegant"
+  ],
+  "mood": "Premium and warm. White page, near-black type, one large field of moving colour.",
+  "fonts": {
+   "display": "Geist",
+   "body": "Geist"
+  },
+  "palette": {
+   "bg": "#ffffff",
+   "surface": "#f5f5f6",
+   "text": "#0a0a0b",
+   "muted": "#5d5d66",
+   "accent": "#0a0a0b",
+   "accentText": "#ffffff",
+   "line": "#e5e5e9"
+  },
+  "radius": "12px",
+  "glow": [
+   "#fff1e8",
+   "#fa9e80",
+   "#9fccf7"
+  ],
+  "premium": true,
+  "layout": "A rounded full-width stage opens the page with very large type and one real object or the main task on it. White sections with a lot of air, one dark section, one giant word at the end.",
+  "motion": "The colour field drifts slowly. The object turns with the pointer. Interface answers under 250ms.",
+  "buttons": [
+   "solid",
+   "ring"
+  ],
+  "avoid": "Purple, several gradients on one page, glass cards without anything behind them."
+ },
+ {
+  "id": "porcelain",
+  "name": "Porcelain",
+  "fits": [
+   "premium",
+   "precise",
+   "corporate",
+   "clean"
+  ],
+  "mood": "Premium and exact. White, cool grey and ink, everything lined up.",
+  "fonts": {
+   "display": "Geist",
+   "body": "Geist"
+  },
+  "palette": {
+   "bg": "#ffffff",
+   "surface": "#f2f4f6",
+   "text": "#0b0f14",
+   "muted": "#56606b",
+   "accent": "#0b0f14",
+   "accentText": "#ffffff",
+   "line": "#dfe4e9"
+  },
+  "radius": "5px",
+  "glow": [
+   "#f7fafc",
+   "#cfe0ee",
+   "#8fb4d6"
+  ],
+  "premium": true,
+  "layout": "Large product or data view first, hairline dividers, captions far from the object. Sharp small radius.",
+  "motion": "Almost still. Objects move with scroll, never by themselves.",
+  "buttons": [
+   "solid",
+   "arrow-box"
+  ],
+  "avoid": "Soft shadows everywhere, badges, decorative icons."
+ },
+ {
+  "id": "midnight",
+  "name": "Midnight",
+  "fits": [
+   "premium",
+   "dark",
+   "cinematic",
+   "night"
+  ],
+  "mood": "Premium and dark. Black room, one lit object, white type.",
+  "fonts": {
+   "display": "Geist",
+   "body": "Geist"
+  },
+  "palette": {
+   "bg": "#08080a",
+   "surface": "#141417",
+   "text": "#f6f6f7",
+   "muted": "#a3a3ad",
+   "accent": "#f6f6f7",
+   "accentText": "#08080a",
+   "line": "#29292f"
+  },
+  "radius": "14px",
+  "glow": [
+   "#15151a",
+   "#c5512f",
+   "#3c6fb0"
+  ],
+  "premium": true,
+  "layout": "Full-screen scenes on black. One light source. Small quiet text beside very large type.",
+  "motion": "Slow light changes, quick controls.",
+  "buttons": [
+   "solid",
+   "border-run"
+  ],
+  "avoid": "Neon, glowing borders on every card, grey text that is hard to read."
+ },
+ {
+  "id": "quiet-lab",
+  "name": "Quiet Lab",
+  "fits": [
+   "ai",
+   "saas",
+   "research",
+   "fintech",
+   "health"
+  ],
+  "mood": "Calm, precise, confident. The feel of a research company that lets the work speak.",
+  "fonts": {
+   "display": "Newsreader",
+   "body": "Instrument Sans"
+  },
+  "palette": {
+   "bg": "#f4f6f4",
+   "surface": "#ffffff",
+   "text": "#17201c",
+   "muted": "#56625c",
+   "accent": "#1f5c4a",
+   "accentText": "#ffffff",
+   "line": "#d5dcd7"
+  },
+  "radius": "10px",
+  "layout": "Wide left margin, one idea per screen, long readable text columns next to one strong image or product view.",
+  "motion": "Slow fades under 400ms. One moving object per page at most.",
+  "buttons": [
+   "solid",
+   "underline"
+  ],
+  "avoid": "Floating glass cards, glowing borders, badge above the headline."
+ },
+ {
+  "id": "sound-stage",
+  "name": "Sound Stage",
+  "fits": [
+   "ai",
+   "audio",
+   "music",
+   "media",
+   "developer"
+  ],
+  "mood": "Mostly white and black, tight type, one living colour object that reacts.",
+  "fonts": {
+   "display": "Hanken Grotesk",
+   "body": "Hanken Grotesk"
+  },
+  "palette": {
+   "bg": "#ffffff",
+   "surface": "#f3f3f1",
+   "text": "#0c0c0c",
+   "muted": "#5d5d5a",
+   "accent": "#0c0c0c",
+   "accentText": "#ffffff",
+   "line": "#dededa"
+  },
+  "radius": "999px",
+  "layout": "Large tight headline, a working demo directly below it, then uneven two-column rows.",
+  "motion": "One shader or gradient orb that answers to input. Everything else still.",
+  "buttons": [
+   "pill",
+   "solid"
+  ],
+  "avoid": "More than one colourful object per screen."
+ },
+ {
+  "id": "swiss-grid",
+  "name": "Swiss Grid",
+  "fits": [
+   "architecture",
+   "agency",
+   "portfolio",
+   "engineering",
+   "industrial"
+  ],
+  "mood": "Strict columns, huge numerals, red used once.",
+  "fonts": {
+   "display": "Archivo",
+   "body": "Archivo"
+  },
+  "palette": {
+   "bg": "#f2f2ef",
+   "surface": "#ffffff",
+   "text": "#111111",
+   "muted": "#55554f",
+   "accent": "#c8201c",
+   "accentText": "#ffffff",
+   "line": "#111111"
+  },
+  "radius": "0px",
+  "layout": "12 columns with visible rules. Text starts on column 1, pictures break the grid on purpose once.",
+  "motion": "Hard cuts and wipes, no easing bounce.",
+  "buttons": [
+   "block",
+   "arrow"
+  ],
+  "avoid": "Shadows, rounded corners, centred text."
+ },
+ {
+  "id": "market-stall",
+  "name": "Market Stall",
+  "fits": [
+   "grocery",
+   "food",
+   "bakery",
+   "restaurant",
+   "d2c"
+  ],
+  "mood": "Hand-painted signs, ripe colour, honest product photos.",
+  "fonts": {
+   "display": "Bricolage Grotesque",
+   "body": "Figtree"
+  },
+  "palette": {
+   "bg": "#fffdf6",
+   "surface": "#ffe9a8",
+   "text": "#24170c",
+   "muted": "#6a5543",
+   "accent": "#b93a12",
+   "accentText": "#ffffff",
+   "line": "#ecd9a3"
+  },
+  "radius": "18px",
+  "layout": "Products start above the fold. Big price tags. Blocks of flat colour instead of cards.",
+  "motion": "Small tilt or squash on press. Nothing on scroll.",
+  "buttons": [
+   "sticker",
+   "solid"
+  ],
+  "avoid": "Dark overlays on food, stock people smiling at salad."
+ },
+ {
+  "id": "night-cinema",
+  "name": "Night Cinema",
+  "fits": [
+   "film",
+   "video",
+   "events",
+   "gaming",
+   "automotive"
+  ],
+  "mood": "Dark room, wide frames, credits-style small type.",
+  "fonts": {
+   "display": "Anton",
+   "body": "Barlow"
+  },
+  "palette": {
+   "bg": "#101114",
+   "surface": "#1b1d22",
+   "text": "#f2efe8",
+   "muted": "#a7a49c",
+   "accent": "#f0b429",
+   "accentText": "#16130a",
+   "line": "#33353b"
+  },
+  "radius": "2px",
+  "layout": "Full-width 21:9 frames stacked with short captions. Type sits in the letterbox, not over faces.",
+  "motion": "Slow scale on hero footage, cut transitions between sections.",
+  "buttons": [
+   "block",
+   "ghost-line"
+  ],
+  "avoid": "Neon green on black, glow on every edge."
+ },
+ {
+  "id": "heritage-craft",
+  "name": "Heritage Craft",
+  "fits": [
+   "saree",
+   "jewellery",
+   "furniture",
+   "handloom",
+   "wedding"
+  ],
+  "mood": "Woven texture, deep dye colours, patient pacing.",
+  "fonts": {
+   "display": "Rozha One",
+   "body": "Mukta"
+  },
+  "palette": {
+   "bg": "#f7efe6",
+   "surface": "#fffaf4",
+   "text": "#2c1210",
+   "muted": "#6d4b45",
+   "accent": "#7c1733",
+   "accentText": "#fff6ec",
+   "line": "#dec7b3"
+  },
+  "radius": "4px",
+  "layout": "Close-up of the material first, product grid second. Border patterns drawn from the craft itself.",
+  "motion": "Slow horizontal drift on fabric close-ups.",
+  "buttons": [
+   "stitched",
+   "solid"
+  ],
+  "avoid": "Gold gradients, generic mandalas."
+ },
+ {
+  "id": "blueprint",
+  "name": "Blueprint",
+  "fits": [
+   "construction",
+   "real-estate",
+   "manufacturing",
+   "3d",
+   "engineering"
+  ],
+  "mood": "Drawings next to the built thing. Measurements are decoration that means something.",
+  "fonts": {
+   "display": "Big Shoulders",
+   "body": "IBM Plex Sans"
+  },
+  "palette": {
+   "bg": "#eef3f7",
+   "surface": "#ffffff",
+   "text": "#0f2436",
+   "muted": "#4b6173",
+   "accent": "#0b5fa5",
+   "accentText": "#ffffff",
+   "line": "#b9cad8"
+  },
+  "radius": "2px",
+  "layout": "A 3D model or plan as the hero, with callouts that lead to real specs.",
+  "motion": "User turns the model. Lines draw in once.",
+  "buttons": [
+   "bracket",
+   "solid"
+  ],
+  "avoid": "Fake coordinates and made-up technical labels."
+ },
+ {
+  "id": "soft-clay",
+  "name": "Soft Clay",
+  "fits": [
+   "kids",
+   "education",
+   "pets",
+   "wellness",
+   "community"
+  ],
+  "mood": "Rounded, tactile, friendly without being childish.",
+  "fonts": {
+   "display": "Baloo 2",
+   "body": "Nunito Sans"
+  },
+  "palette": {
+   "bg": "#eef7fb",
+   "surface": "#ffffff",
+   "text": "#16324a",
+   "muted": "#4c6579",
+   "accent": "#c2410c",
+   "accentText": "#ffffff",
+   "line": "#cfe3ee"
+  },
+  "radius": "26px",
+  "layout": "Overlapping shapes, big photos in soft masks, short lines of copy.",
+  "motion": "Springy press and hover, still when idle.",
+  "buttons": [
+   "push",
+   "pill"
+  ],
+  "avoid": "Emoji as icons, five pastel colours at once."
+ },
+ {
+  "id": "poster",
+  "name": "Poster",
+  "fits": [
+   "event",
+   "streetwear",
+   "agency",
+   "launch",
+   "music"
+  ],
+  "mood": "One enormous thing. Flat colour edge to edge.",
+  "fonts": {
+   "display": "Dela Gothic One",
+   "body": "Space Grotesk"
+  },
+  "palette": {
+   "bg": "#ff5a36",
+   "surface": "#ffe8d6",
+   "text": "#1a0b07",
+   "muted": "#4a1d12",
+   "accent": "#1a0b07",
+   "accentText": "#ffe8d6",
+   "line": "#1a0b07"
+  },
+  "radius": "0px",
+  "layout": "Each section is its own poster with its own colour and crop.",
+  "motion": "Sections snap or slide over each other.",
+  "buttons": [
+   "block",
+   "offset"
+  ],
+  "avoid": "Small text over busy pictures."
+ },
+ {
+  "id": "botanical",
+  "name": "Botanical",
+  "fits": [
+   "skincare",
+   "organic",
+   "spa",
+   "garden",
+   "farm"
+  ],
+  "mood": "Morning light, leaf greens, lots of air.",
+  "fonts": {
+   "display": "Gloock",
+   "body": "Albert Sans"
+  },
+  "palette": {
+   "bg": "#eff4e8",
+   "surface": "#fbfdf7",
+   "text": "#1d2c17",
+   "muted": "#54654b",
+   "accent": "#3c6620",
+   "accentText": "#ffffff",
+   "line": "#cddbbd"
+  },
+  "radius": "14px",
+  "layout": "Ingredient close-ups at full height beside narrow text.",
+  "motion": "Gentle parallax on one plant, off for reduced motion.",
+  "buttons": [
+   "solid",
+   "underline"
+  ],
+  "avoid": "Leaf icons beside every line."
+ },
+ {
+  "id": "luxe-noir",
+  "name": "Luxe Noir",
+  "fits": [
+   "hotel",
+   "fashion",
+   "perfume",
+   "watch",
+   "fine-dining"
+  ],
+  "mood": "Silence, shadow, one detail lit.",
+  "fonts": {
+   "display": "Italiana",
+   "body": "Jost"
+  },
+  "palette": {
+   "bg": "#14110f",
+   "surface": "#1f1b18",
+   "text": "#efe7dc",
+   "muted": "#b3a899",
+   "accent": "#d8c3a5",
+   "accentText": "#1a1512",
+   "line": "#3a332d"
+  },
+  "radius": "0px",
+  "layout": "Single tall images with captions in the margin. Two items per row, never four.",
+  "motion": "Crossfades of 700ms on images only.",
+  "buttons": [
+   "ghost-line",
+   "underline"
+  ],
+  "avoid": "Gold foil effects, script fonts."
+ },
+ {
+  "id": "newsprint",
+  "name": "Newsprint",
+  "fits": [
+   "news",
+   "blog",
+   "magazine",
+   "ngo",
+   "politics"
+  ],
+  "mood": "Dense, ranked, trustworthy.",
+  "fonts": {
+   "display": "Libre Caslon Display",
+   "body": "Source Serif 4"
+  },
+  "palette": {
+   "bg": "#fbfbf8",
+   "surface": "#ffffff",
+   "text": "#141414",
+   "muted": "#50504c",
+   "accent": "#8a1020",
+   "accentText": "#ffffff",
+   "line": "#c9c9c2"
+  },
+  "radius": "0px",
+  "layout": "One lead story, two seconds, a column of briefs. Size shows importance.",
+  "motion": "None.",
+  "buttons": [
+   "underline",
+   "solid"
+  ],
+  "avoid": "Equal cards for unequal stories."
+ },
+ {
+  "id": "control-room",
+  "name": "Control Room",
+  "fits": [
+   "admin",
+   "dashboard",
+   "crm",
+   "logistics",
+   "internal"
+  ],
+  "mood": "Compact, quiet, fast to scan.",
+  "fonts": {
+   "display": "Public Sans",
+   "body": "Public Sans"
+  },
+  "palette": {
+   "bg": "#f5f6f8",
+   "surface": "#ffffff",
+   "text": "#171a21",
+   "muted": "#5a6270",
+   "accent": "#2450c5",
+   "accentText": "#ffffff",
+   "line": "#dfe3e9"
+  },
+  "radius": "8px",
+  "layout": "Left nav, sticky filters, tables first and charts second. Numbers line up on the right.",
+  "motion": "Only state changes, under 150ms.",
+  "buttons": [
+   "solid",
+   "quiet"
+  ],
+  "avoid": "Hero banners, gradient stat cards."
+ },
+ {
+  "id": "bazaar-pop",
+  "name": "Bazaar Pop",
+  "fits": [
+   "marketplace",
+   "fashion",
+   "offers",
+   "local",
+   "travel"
+  ],
+  "mood": "Loud, generous, Indian street colour with order underneath.",
+  "fonts": {
+   "display": "Modak",
+   "body": "Hind"
+  },
+  "palette": {
+   "bg": "#fff7fb",
+   "surface": "#ffd23f",
+   "text": "#2a0a2e",
+   "muted": "#694a6c",
+   "accent": "#a80f6b",
+   "accentText": "#ffffff",
+   "line": "#f0c9de"
+  },
+  "radius": "12px",
+  "layout": "Category strips in flat colours, offers as ticket shapes, products in dense rows.",
+  "motion": "Tickets wiggle once on entry.",
+  "buttons": [
+   "sticker",
+   "offset"
+  ],
+  "avoid": "More than three saturated colours per screen."
+ },
+ {
+  "id": "marigold-invite",
+  "name": "Marigold Invite",
+  "fits": [
+   "matrimony",
+   "wedding",
+   "festival",
+   "jewellery",
+   "temple"
+  ],
+  "mood": "Festive and trusted. Turmeric yellow as the ground, deep red ink, like a well-printed wedding card.",
+  "fonts": {
+   "display": "Yeseva One",
+   "body": "Mukta"
+  },
+  "palette": {
+   "bg": "#f4b63f",
+   "surface": "#fff7e0",
+   "text": "#2e0b1a",
+   "muted": "#5c2a1c",
+   "accent": "#8c1c3a",
+   "accentText": "#ffffff",
+   "line": "#cf922a"
+  },
+  "radius": "6px",
+  "layout": "Wide panels with one patterned edge. Forms look like stationery. Text blocks alternate between two and five columns.",
+  "motion": "Petal-slow reveals. The pattern may draw itself once.",
+  "buttons": [
+   "stitched",
+   "double-line"
+  ],
+  "avoid": "Hearts, stock couples, red gradients."
+ },
+ {
+  "id": "clear-clinic",
+  "name": "Clear Clinic",
+  "fits": [
+   "clinic",
+   "health",
+   "service",
+   "consultancy",
+   "insurance"
+  ],
+  "mood": "Plain, kind and quick to read at any age.",
+  "fonts": {
+   "display": "Red Hat Display",
+   "body": "Red Hat Text"
+  },
+  "palette": {
+   "bg": "#f3f8fa",
+   "surface": "#ffffff",
+   "text": "#10242e",
+   "muted": "#4a626d",
+   "accent": "#0b6178",
+   "accentText": "#ffffff",
+   "line": "#cfdfe5"
+  },
+  "radius": "12px",
+  "layout": "Task first. Big labels, big fields, one column on phones with the phone number always in reach.",
+  "motion": "Almost none. Feedback on press and on save.",
+  "buttons": [
+   "solid",
+   "arrow"
+  ],
+  "avoid": "Heartbeat lines, floating pills, smiling models."
+ },
+ {
+  "id": "campus",
+  "name": "Campus",
+  "fits": [
+   "school",
+   "college",
+   "courses",
+   "education",
+   "jobs"
+  ],
+  "mood": "Open, organised, proud of its people.",
+  "fonts": {
+   "display": "Familjen Grotesk",
+   "body": "Atkinson Hyperlegible"
+  },
+  "palette": {
+   "bg": "#f6f4ea",
+   "surface": "#ffffff",
+   "text": "#14213a",
+   "muted": "#525d73",
+   "accent": "#1b4fb0",
+   "accentText": "#ffffff",
+   "line": "#d7d6c6"
+  },
+  "radius": "4px",
+  "layout": "Notice-board density beside full-width campus photos. Dates in a strong left column.",
+  "motion": "Underlines and small slides only.",
+  "buttons": [
+   "block",
+   "underline"
+  ],
+  "avoid": "Graduation caps, blue gradients, counters."
+ },
+ {
+  "id": "glasshouse",
+  "name": "Glasshouse",
+  "fits": [
+   "ai",
+   "app",
+   "agency",
+   "portfolio",
+   "hardware",
+   "saas"
+  ],
+  "mood": "Near-empty white, exact type, one object in clear light.",
+  "fonts": {
+   "display": "Geist",
+   "body": "Geist"
+  },
+  "palette": {
+   "bg": "#fafafa",
+   "surface": "#ffffff",
+   "text": "#0b0b0c",
+   "muted": "#5d5d63",
+   "accent": "#0b0b0c",
+   "accentText": "#ffffff",
+   "line": "#e3e3e6"
+  },
+  "radius": "14px",
+  "layout": "One object per screen with a lot of air. Captions small and far from the object.",
+  "motion": "Smooth scroll-linked movement of that one object.",
+  "buttons": [
+   "pill",
+   "slide-label"
+  ],
+  "avoid": "Blurred colour blobs, glass cards, gradient text."
+ },
+ {
+  "id": "motor",
+  "name": "Motor",
+  "fits": [
+   "automotive",
+   "logistics",
+   "manufacturing",
+   "industrial",
+   "sports"
+  ],
+  "mood": "Engineered and fast, like a parts catalogue.",
+  "fonts": {
+   "display": "Saira Condensed",
+   "body": "Saira"
+  },
+  "palette": {
+   "bg": "#eceeef",
+   "surface": "#ffffff",
+   "text": "#15181a",
+   "muted": "#555d61",
+   "accent": "#c22a10",
+   "accentText": "#ffffff",
+   "line": "#c6cbce"
+  },
+  "radius": "3px",
+  "layout": "Side-on photos across the full width, specification strips under them, numbers set large.",
+  "motion": "Quick, straight movements. Nothing bounces.",
+  "buttons": [
+   "notch",
+   "bracket"
+  ],
+  "avoid": "Carbon texture, neon, speed lines."
+ },
+ {
+  "id": "verandah",
+  "name": "Verandah",
+  "fits": [
+   "hotel",
+   "travel",
+   "interiors",
+   "farm",
+   "homestay",
+   "resort"
+  ],
+  "mood": "Sunlit, slow, made of plaster, wood and shade.",
+  "fonts": {
+   "display": "Instrument Serif",
+   "body": "Albert Sans"
+  },
+  "palette": {
+   "bg": "#eef0e6",
+   "surface": "#f9faf4",
+   "text": "#26301f",
+   "muted": "#5b6650",
+   "accent": "#3f5b2a",
+   "accentText": "#ffffff",
+   "line": "#cfd5c0"
+  },
+  "radius": "2px",
+  "layout": "Tall photos beside short text, offset like rooms around a courtyard. Generous lower margins.",
+  "motion": "Light moves, content does not.",
+  "buttons": [
+   "ghost-line",
+   "underline"
+  ],
+  "avoid": "Palm leaves, script fonts, beige everything."
+ }
+]
